@@ -1,685 +1,586 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090612">
+  <meta name="description" content="DJPARTYBOXX – Deep House, Bass House and electronic music remixes.">
+  <title>DJPARTYBOXX | Electronic Music</title>
 
-<title>DJ PARTYBOXX | Official Website</title>
-<meta name="description" content="Official DJ PARTYBOXX website. Electronic music, Deep House, Bass House and remixes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #090612;
+      --panel: #151020;
+      --purple: #a855f7;
+      --pink: #ec4899;
+      --text: #ffffff;
+      --muted: #aaa1b8;
+    }
 
-<style>
-:root {
-  --bg: #080811;
-  --panel: #12111e;
-  --purple: #a855f7;
-  --pink: #e879f9;
-  --text: #ffffff;
-  --muted: #aaa5b7;
-}
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-html {
-  scroll-behavior: smooth;
-}
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
 
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
-  overflow-x: hidden;
-}
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-a {
-  text-decoration: none;
-}
+    .glow {
+      position: fixed;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      filter: blur(130px);
+      opacity: .18;
+      z-index: -1;
+      pointer-events: none;
+    }
 
-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  min-height: 76px;
-  padding: 18px 8%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background: rgba(8,8,17,.94);
-  backdrop-filter: blur(15px);
-  border-bottom: 1px solid #30203e;
-}
+    .glow.one {
+      background: var(--purple);
+      top: 5%;
+      left: -180px;
+    }
 
-.logo {
-  font-size: 23px;
-  font-weight: 900;
-  letter-spacing: 2px;
-}
+    .glow.two {
+      background: var(--pink);
+      right: -180px;
+      top: 55%;
+    }
 
-.logo span {
-  color: var(--purple);
-}
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(9,6,18,.88);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid #ffffff12;
+    }
 
-nav {
-  display: flex;
-  align-items: center;
-  gap: 25px;
-}
+    nav {
+      max-width: 1150px;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
 
-nav a {
-  color: #ccc;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  transition: .3s;
-}
+    .logo {
+      font-weight: 900;
+      font-size: 21px;
+      letter-spacing: -1px;
+    }
 
-nav a:hover {
-  color: var(--pink);
-}
+    .logo span {
+      color: var(--pink);
+    }
 
-.language-switch {
-  display: flex;
-  gap: 5px;
-  padding: 5px;
-  background: #191526;
-  border: 1px solid #39264b;
-  border-radius: 8px;
-}
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 13px;
+      color: var(--muted);
+    }
 
-.language-switch button {
-  background: transparent;
-  border: 0;
-  color: #aaa;
-  padding: 7px 10px;
-  cursor: pointer;
-  font-family: inherit;
-  font-weight: 800;
-  border-radius: 5px;
-}
+    .nav-links a:hover {
+      color: var(--pink);
+    }
 
-.language-switch button.active {
-  background: var(--purple);
-  color: white;
-}
+    .language {
+      display: flex;
+      gap: 5px;
+      background: var(--panel);
+      padding: 5px;
+      border-radius: 30px;
+    }
 
-.hero {
-  min-height: 650px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  text-align: center;
-  padding: 60px 20px;
-  background:
-    radial-gradient(ellipse at 50% 45%, #7623a955, transparent 60%),
-    radial-gradient(ellipse at 50% 100%, #27103e, transparent 70%);
-}
+    .language button {
+      background: transparent;
+      border: 0;
+      color: var(--muted);
+      padding: 7px 10px;
+      cursor: pointer;
+      border-radius: 20px;
+      font-weight: 700;
+    }
 
-.tag {
-  color: var(--pink);
-  font-size: 12px;
-  letter-spacing: 6px;
-  margin-bottom: 25px;
-  font-weight: 700;
-}
+    .language button.active {
+      background: var(--purple);
+      color: white;
+    }
 
-.hero h1 {
-  font-size: clamp(43px, 9vw, 100px);
-  font-weight: 900;
-  letter-spacing: 3px;
-  text-shadow: 0 0 35px #a855f788;
-}
+    .hero {
+      max-width: 1100px;
+      margin: auto;
+      padding: 115px 20px 105px;
+      text-align: center;
+    }
 
-.hero h1 span {
-  color: var(--purple);
-}
+    .tag {
+      display: inline-block;
+      padding: 9px 16px;
+      border: 1px solid #a855f755;
+      background: #a855f714;
+      border-radius: 30px;
+      color: #d8a8ff;
+      font-size: 12px;
+      letter-spacing: 2px;
+      margin-bottom: 28px;
+    }
 
-.hero p {
-  margin: 25px 0 35px;
-  color: #bbb;
-  letter-spacing: 4px;
-  font-size: 13px;
-}
+    h1 {
+      font-size: clamp(43px, 8vw, 88px);
+      font-weight: 900;
+      letter-spacing: -5px;
+      line-height: 1.05;
+    }
 
-.btn {
-  display: inline-block;
-  background: linear-gradient(110deg, #9333ea, #c026d3);
-  color: white;
-  padding: 16px 30px;
-  border-radius: 8px;
-  font-weight: 800;
-  font-size: 13px;
-  letter-spacing: 1px;
-  transition: .3s;
-  box-shadow: 0 0 25px #a855f744;
-}
+    h1 span {
+      background: linear-gradient(90deg, var(--purple), var(--pink));
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
 
-.btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 0 35px #a855f788;
-}
+    .hero p {
+      max-width: 620px;
+      margin: 25px auto;
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 16px;
+    }
 
-section {
-  padding: 90px 10%;
-  text-align: center;
-  scroll-margin-top: 85px;
-}
+    .buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 32px;
+    }
 
-.section-label {
-  color: var(--pink);
-  font-size: 11px;
-  letter-spacing: 5px;
-  margin-bottom: 15px;
-  font-weight: 800;
-}
+    .btn {
+      padding: 15px 25px;
+      border-radius: 30px;
+      font-weight: 800;
+      font-size: 13px;
+      transition: .25s;
+      display: inline-block;
+    }
 
-h2 {
-  font-size: 36px;
-  font-weight: 900;
-  margin-bottom: 22px;
-  letter-spacing: -1px;
-}
+    .btn.primary {
+      background: linear-gradient(100deg, var(--purple), var(--pink));
+      box-shadow: 0 0 30px #a855f744;
+    }
 
-h2 span {
-  color: var(--pink);
-}
+    .btn.secondary {
+      border: 1px solid #ffffff30;
+      background: #ffffff08;
+    }
 
-.description {
-  color: var(--muted);
-  max-width: 680px;
-  margin: auto;
-  line-height: 1.9;
-  font-size: 15px;
-  font-weight: 400;
-}
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px #a855f755;
+    }
 
-.about {
-  background: linear-gradient(180deg, #080811, #100c1b);
-}
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 65px 20px;
+    }
 
-.music-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 22px;
-  margin-top: 45px;
-}
+    .section-title {
+      font-size: 32px;
+      font-weight: 900;
+      margin-bottom: 15px;
+      letter-spacing: -1px;
+    }
 
-.music-card {
-  background: linear-gradient(145deg, #21172f, #11101b);
-  border: 1px solid #39264b;
-  border-radius: 15px;
-  padding: 40px 22px;
-  transition: .3s;
-}
+    .section-subtitle {
+      color: var(--muted);
+      margin-bottom: 30px;
+      line-height: 1.7;
+    }
 
-.music-card:hover {
-  transform: translateY(-8px);
-  border-color: var(--purple);
-  box-shadow: 0 0 30px #a855f733;
-}
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
 
-.music-icon {
-  font-size: 38px;
-  margin-bottom: 20px;
-}
+    .card {
+      background: linear-gradient(145deg, #1d142c, #100c19);
+      border: 1px solid #ffffff12;
+      border-radius: 18px;
+      padding: 28px;
+      transition: .25s;
+    }
 
-.music-card h3 {
-  margin-bottom: 13px;
-  font-size: 20px;
-  font-weight: 800;
-}
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: #a855f777;
+      box-shadow: 0 10px 35px #a855f71c;
+    }
 
-.music-card p {
-  color: #aaa;
-  line-height: 1.7;
-  font-size: 14px;
-}
+    .card .emoji {
+      font-size: 32px;
+      margin-bottom: 18px;
+    }
 
-.releases {
-  background: #0e0c18;
-}
+    .card h3 {
+      font-size: 19px;
+      margin-bottom: 12px;
+    }
 
-.video-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 25px;
-  max-width: 950px;
-  margin: 45px auto 35px;
-  text-align: left;
-}
+    .card p {
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--muted);
+    }
 
-.video-card {
-  overflow: hidden;
-  border-radius: 13px;
-  background: #191526;
-  border: 1px solid #342344;
-  transition: .3s;
-}
+    .video-box {
+      background: var(--panel);
+      border: 1px solid #ffffff15;
+      border-radius: 20px;
+      padding: 15px;
+      overflow: hidden;
+    }
 
-.video-card:hover {
-  transform: translateY(-6px);
-  border-color: var(--purple);
-}
+    .video-box iframe {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 0;
+      border-radius: 12px;
+    }
 
-.video-card img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-}
+    .video-caption {
+      padding: 20px 5px 5px;
+    }
 
-.video-info {
-  padding: 20px;
-}
+    .video-caption h3 {
+      margin-bottom: 8px;
+    }
 
-.video-info h3 {
-  font-size: 16px;
-  margin-bottom: 10px;
-  line-height: 1.5;
-}
+    .video-caption p {
+      color: var(--muted);
+      font-size: 13px;
+    }
 
-.video-info p {
-  color: #999;
-  font-size: 12px;
-}
+    .contact {
+      text-align: center;
+      background: linear-gradient(120deg, #a855f71b, #ec48991b);
+      border: 1px solid #ffffff12;
+      border-radius: 25px;
+      padding: 55px 20px;
+    }
 
-.video-info a {
-  color: var(--pink);
-  display: inline-block;
-  margin-top: 15px;
-  font-size: 13px;
-  font-weight: 800;
-}
+    .contact h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
 
-.video-main {
-  max-width: 850px;
-  margin: 45px auto;
-  padding: 7px;
-  background: linear-gradient(130deg, #9333ea, #e879f9);
-  border-radius: 16px;
-  box-shadow: 0 0 35px #a855f733;
-}
+    .contact p {
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
 
-.video-main iframe {
-  width: 100%;
-  display: block;
-  aspect-ratio: 16 / 9;
-  border: 0;
-  border-radius: 11px;
-}
+    footer {
+      text-align: center;
+      padding: 35px 20px;
+      border-top: 1px solid #ffffff12;
+      color: var(--muted);
+      font-size: 12px;
+    }
 
-.youtube-section {
-  background:
-    radial-gradient(ellipse at center, #35134e55, transparent 70%),
-    #080811;
-}
+    footer span {
+      color: var(--pink);
+    }
 
-.channel-name {
-  font-size: 25px;
-  font-weight: 900;
-  margin-bottom: 25px;
-}
+    @media(max-width: 700px) {
+      nav {
+        flex-wrap: wrap;
+      }
 
-.channel-name span {
-  color: var(--pink);
-}
+      .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 17px;
+        font-size: 11px;
+      }
 
-.contact {
-  background: #100d19;
-}
+      .cards {
+        grid-template-columns: 1fr;
+      }
 
-footer {
-  padding: 40px 20px;
-  text-align: center;
-  color: #888;
-  border-top: 1px solid #30203e;
-  font-size: 13px;
-  line-height: 2;
-}
+      .hero {
+        padding-top: 85px;
+      }
 
-footer span {
-  color: var(--pink);
-}
+      h1 {
+        letter-spacing: -2px;
+      }
 
-@media(max-width:750px) {
-  header {
-    flex-direction: column;
-    gap: 18px;
-    padding: 20px 10px;
-  }
-
-  nav {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-  }
-
-  nav a {
-    font-size: 11px;
-  }
-
-  .hero {
-    min-height: 530px;
-  }
-
-  section {
-    padding: 65px 7%;
-  }
-
-  h2 {
-    font-size: 29px;
-  }
-}
-</style>
+      section {
+        padding: 45px 18px;
+      }
+    }
+  </style>
 </head>
 
 <body>
+  <div class="glow one"></div>
+  <div class="glow two"></div>
 
-<header>
-  <div class="logo">DJ <span>PARTYBOXX</span></div>
+  <header>
+    <nav>
+      <a href="#" class="logo">DJ<span>PARTYBOXX</span></a>
 
-  <nav>
-    <a href="#about" data-i18n="navAbout">ABOUT</a>
-    <a href="#music" data-i18n="navMusic">MUSIC</a>
-    <a href="#releases" data-i18n="navReleases">RELEASES</a>
-    <a href="#youtube">YOUTUBE</a>
+      <div class="nav-links">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#music" data-i18n="navMusic">Music</a>
+        <a href="#latest" data-i18n="navLatest">Latest</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </div>
 
-    <div class="language-switch">
-      <button id="plButton" onclick="setLanguage('pl')">PL</button>
-      <button id="enButton" onclick="setLanguage('en')">EN</button>
-    </div>
-  </nav>
-</header>
+      <div class="language">
+        <button id="plBtn" onclick="setLanguage('pl')">PL</button>
+        <button id="enBtn" onclick="setLanguage('en')">EN</button>
+      </div>
+    </nav>
+  </header>
 
-<!-- HERO -->
+  <main>
+    <div class="hero">
+      <div class="tag">ELECTRONIC MUSIC PROJECT</div>
 
-<div class="hero">
-  <div class="tag" data-i18n="heroTag">OFFICIAL MUSIC WEBSITE</div>
+      <h1>DJ<span>PARTYBOXX</span></h1>
 
-  <h1>DJ <span>PARTYBOXX</span></h1>
-
-  <p data-i18n="heroSlogan">FEEL THE MUSIC. LIVE THE BEAT.</p>
-
-  <a href="#releases" class="btn" data-i18n="discover">
-    DISCOVER MY MUSIC
-  </a>
-</div>
-
-<!-- ABOUT -->
-
-<section class="about" id="about">
-  <div class="section-label" data-i18n="aboutLabel">WELCOME TO MY WORLD</div>
-
-  <h2>ABOUT <span data-i18n="me">ME</span></h2>
-
-  <p class="description" data-i18n="aboutText">
-    Welcome to the official DJ PARTYBOXX website!
-    Discover electronic music, remixes and new projects.
-    From atmospheric Deep House to powerful Bass House drops.
-    Turn up the volume and enjoy the music!
-  </p>
-</section>
-
-<!-- MUSIC -->
-
-<section id="music">
-  <div class="section-label" data-i18n="musicLabel">MY SOUND</div>
-
-  <h2>MUSIC <span data-i18n="style">STYLE</span></h2>
-
-  <p class="description" data-i18n="musicIntro">
-    Different sounds. One passion. Electronic music.
-  </p>
-
-  <div class="music-grid">
-
-    <div class="music-card">
-      <div class="music-icon">🎧</div>
-      <h3>Deep House</h3>
-      <p data-i18n="deepText">
-        Atmospheric sounds, melodic vibes and deep energy.
+      <p data-i18n="heroText">
+        Welcome to my music world. Discover Deep House, Bass House and unique remixes.
       </p>
-    </div>
 
-    <div class="music-card">
-      <div class="music-icon">🔊</div>
-      <h3>Bass House</h3>
-      <p data-i18n="bassText">
-        Powerful basslines, energetic drops and strong beats.
-      </p>
-    </div>
+      <div class="buttons">
+        <a class="btn primary"
+           href="https://www.youtube.com/@DJPARTYBOXX"
+           target="_blank" rel="noopener"
+           data-i18n="listen">LISTEN ON YOUTUBE</a>
 
-    <div class="music-card">
-      <div class="music-icon">🎵</div>
-      <h3 data-i18n="remixes">Remixes</h3>
-      <p data-i18n="remixText">
-        Electronic remixes and musical projects.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-<!-- RELEASES -->
-
-<section class="releases" id="releases">
-
-  <div class="section-label" data-i18n="newMusic">NEW MUSIC</div>
-
-  <h2>LATEST <span data-i18n="releases">RELEASES</span></h2>
-
-  <p class="description" data-i18n="releaseIntro">
-    Check out music and videos from DJ PARTYBOXX.
-  </p>
-
-  <div class="video-grid">
-
-    <div class="video-card">
-      <a href="https://www.youtube.com/watch?v=ZEgkop81YxI"
-         target="_blank" rel="noopener noreferrer">
-        <img
-          src="https://img.youtube.com/vi/ZEgkop81YxI/hqdefault.jpg"
-          alt="DJ PARTYBOXX video">
-      </a>
-
-      <div class="video-info">
-        <h3>STO LAT - VIXA REMIX MEGA BASS x Ninjago Kai | DJ PARTYBOXX</h3>
-        <p>DJ PARTYBOXX • YouTube</p>
-        <a href="https://www.youtube.com/watch?v=ZEgkop81YxI"
-           target="_blank" rel="noopener noreferrer"
-           data-i18n="watchVideo">
-          ▶ WATCH VIDEO
+        <a class="btn secondary" href="#music" data-i18n="discover">
+          DISCOVER MUSIC
         </a>
       </div>
     </div>
 
-  </div>
+    <section id="about">
+      <h2 class="section-title" data-i18n="aboutTitle">About DJPARTYBOXX</h2>
 
-  <a class="btn"
-     href="https://www.youtube.com/@DJPARTYBOXX/videos"
-     target="_blank" rel="noopener noreferrer"
-     data-i18n="allVideos">
-    VIEW ALL VIDEOS
-  </a>
+      <p class="section-subtitle" data-i18n="aboutText">
+        DJPARTYBOXX is an electronic music project focused on powerful sounds,
+        energetic drops and unique musical atmosphere.
+      </p>
+    </section>
 
-</section>
+    <section id="music">
+      <h2 class="section-title" data-i18n="musicTitle">Music styles</h2>
 
-<!-- YOUTUBE -->
+      <p class="section-subtitle" data-i18n="musicSub">
+        Explore the sounds that define DJPARTYBOXX.
+      </p>
 
-<section class="youtube-section" id="youtube">
+      <div class="cards">
+        <div class="card">
+          <div class="emoji">🌌</div>
+          <h3>Deep House</h3>
+          <p data-i18n="deepText">
+            Smooth melodies, deep bass and atmospheric electronic sounds.
+          </p>
+        </div>
 
-  <div class="section-label" data-i18n="watchListen">WATCH & LISTEN</div>
+        <div class="card">
+          <div class="emoji">🔥</div>
+          <h3>Bass House</h3>
+          <p data-i18n="bassText">
+            Powerful basslines, energetic drops and heavy electronic beats.
+          </p>
+        </div>
 
-  <h2>MY <span>YOUTUBE</span></h2>
+        <div class="card">
+          <div class="emoji">🎧</div>
+          <h3>Remixes</h3>
+          <p data-i18n="remixText">
+            Fresh electronic interpretations and original musical ideas.
+          </p>
+        </div>
+      </div>
+    </section>
 
-  <p class="description" data-i18n="youtubeIntro">
-    Visit my official YouTube channel.
-    Discover mixes, remixes and new music projects!
-  </p>
+    <section id="latest">
+      <h2 class="section-title" data-i18n="latestTitle">Latest release</h2>
 
-  <div class="video-main">
-    <iframe
-      src="https://www.youtube.com/embed/ZEgkop81YxI"
-      title="DJ PARTYBOXX YouTube video"
-      loading="lazy"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allowfullscreen>
-    </iframe>
-  </div>
+      <p class="section-subtitle" data-i18n="latestSub">
+        Check out music from the DJPARTYBOXX channel.
+      </p>
 
-  <div class="channel-name">
-    DJ <span>PARTYBOXX</span>
-  </div>
+      <div class="video-box">
+        <iframe
+          src="https://www.youtube.com/embed/ZEgkop81YxI"
+          title="DJPARTYBOXX YouTube video"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
 
-  <a class="btn"
-     href="https://www.youtube.com/@DJPARTYBOXX?sub_confirmation=1"
-     target="_blank" rel="noopener noreferrer"
-     data-i18n="subscribe">
-    ▶ SUBSCRIBE ON YOUTUBE
-  </a>
+        <div class="video-caption">
+          <h3>DJPARTYBOXX</h3>
+          <p data-i18n="videoText">Electronic music and remixes.</p>
+        </div>
+      </div>
 
-</section>
+      <div class="buttons">
+        <a class="btn secondary"
+           href="https://www.youtube.com/@DJPARTYBOXX/videos"
+           target="_blank" rel="noopener"
+           data-i18n="moreVideos">MORE VIDEOS</a>
+      </div>
+    </section>
 
-<!-- CONTACT -->
+    <section id="contact">
+      <div class="contact">
+        <h2 data-i18n="contactTitle">Stay connected</h2>
 
-<section class="contact">
-  <div class="section-label" data-i18n="stayConnected">STAY CONNECTED</div>
+        <p data-i18n="contactText">
+          Follow DJPARTYBOXX and discover new music.
+        </p>
 
-  <h2>FOLLOW <span data-i18n="theBeat">THE BEAT</span></h2>
+        <a class="btn primary"
+           href="https://www.youtube.com/@DJPARTYBOXX?sub_confirmation=1"
+           target="_blank" rel="noopener"
+           data-i18n="subscribe">SUBSCRIBE ON YOUTUBE</a>
+      </div>
+    </section>
+  </main>
 
-  <p class="description" data-i18n="contactText">
-    Stay tuned for new music, remixes and projects.
-    Follow DJ PARTYBOXX on YouTube!
-  </p>
+  <footer>
+    © <span id="year"></span> DJPARTYBOXX. <span data-i18n="rights">All rights reserved.</span>
+  </footer>
 
-  <br><br>
+  <script>
+    const translations = {
+      en: {
+        navAbout: "About",
+        navMusic: "Music",
+        navLatest: "Latest",
+        navContact: "Contact",
+        heroText: "Welcome to my music world. Discover Deep House, Bass House and unique remixes.",
+        listen: "LISTEN ON YOUTUBE",
+        discover: "DISCOVER MUSIC",
+        aboutTitle: "About DJPARTYBOXX",
+        aboutText: "DJPARTYBOXX is an electronic music project focused on powerful sounds, energetic drops and unique musical atmosphere.",
+        musicTitle: "Music styles",
+        musicSub: "Explore the sounds that define DJPARTYBOXX.",
+        deepText: "Smooth melodies, deep bass and atmospheric electronic sounds.",
+        bassText: "Powerful basslines, energetic drops and heavy electronic beats.",
+        remixText: "Fresh electronic interpretations and original musical ideas.",
+        latestTitle: "Latest release",
+        latestSub: "Check out music from the DJPARTYBOXX channel.",
+        videoText: "Electronic music and remixes.",
+        moreVideos: "MORE VIDEOS",
+        contactTitle: "Stay connected",
+        contactText: "Follow DJPARTYBOXX and discover new music.",
+        subscribe: "SUBSCRIBE ON YOUTUBE",
+        rights: "All rights reserved."
+      },
 
-  <a class="btn"
-     href="https://www.youtube.com/@DJPARTYBOXX"
-     target="_blank" rel="noopener noreferrer"
-     data-i18n="visitChannel">
-    VISIT MY CHANNEL
-  </a>
-</section>
+      pl: {
+        navAbout: "O mnie",
+        navMusic: "Muzyka",
+        navLatest: "Najnowsze",
+        navContact: "Kontakt",
+        heroText: "Witaj w moim muzycznym świecie. Odkryj Deep House, Bass House i wyjątkowe remiksy.",
+        listen: "SŁUCHAJ NA YOUTUBE",
+        discover: "ODKRYJ MUZYKĘ",
+        aboutTitle: "O DJPARTYBOXX",
+        aboutText: "DJPARTYBOXX to projekt muzyki elektronicznej, skupiający się na mocnym brzmieniu, energetycznych dropach i wyjątkowym klimacie.",
+        musicTitle: "Style muzyczne",
+        musicSub: "Poznaj brzmienia, które tworzą DJPARTYBOXX.",
+        deepText: "Melodyjne brzmienia, głęboki bas i klimatyczna muzyka elektroniczna.",
+        bassText: "Mocne linie basowe, energetyczne dropy i dynamiczne elektroniczne bity.",
+        remixText: "Świeże elektroniczne interpretacje i oryginalne pomysły muzyczne.",
+        latestTitle: "Najnowszy utwór",
+        latestSub: "Sprawdź muzykę na kanale DJPARTYBOXX.",
+        videoText: "Muzyka elektroniczna i remiksy.",
+        moreVideos: "WIĘCEJ FILMÓW",
+        contactTitle: "Bądź na bieżąco",
+        contactText: "Obserwuj DJPARTYBOXX i odkrywaj nową muzykę.",
+        subscribe: "SUBSKRYBUJ NA YOUTUBE",
+        rights: "Wszelkie prawa zastrzeżone."
+      }
+    };
 
-<footer>
-  © 2026 <span>DJ PARTYBOXX</span>.
-  <span data-i18n="rights">All rights reserved.</span>
-  <br>
-  <span data-i18n="official">OFFICIAL WEBSITE</span>
-  <br>
-  FEEL THE MUSIC. LIVE THE BEAT.
-</footer>
+    function setLanguage(lang) {
+      const dictionary = translations[lang];
+      if (!dictionary) return;
 
-<script>
-const translations = {
-  en: {
-    navAbout: "ABOUT",
-    navMusic: "MUSIC",
-    navReleases: "RELEASES",
-    heroTag: "OFFICIAL MUSIC WEBSITE",
-    heroSlogan: "FEEL THE MUSIC. LIVE THE BEAT.",
-    discover: "DISCOVER MY MUSIC",
-    aboutLabel: "WELCOME TO MY WORLD",
-    me: "ME",
-    aboutText: "Welcome to the official DJ PARTYBOXX website! Discover electronic music, remixes and new projects. From atmospheric Deep House to powerful Bass House drops. Turn up the volume and enjoy the music!",
-    musicLabel: "MY SOUND",
-    style: "STYLE",
-    musicIntro: "Different sounds. One passion. Electronic music.",
-    deepText: "Atmospheric sounds, melodic vibes and deep energy.",
-    bassText: "Powerful basslines, energetic drops and strong beats.",
-    remixes: "Remixes",
-    remixText: "Electronic remixes and musical projects.",
-    newMusic: "NEW MUSIC",
-    releases: "RELEASES",
-    releaseIntro: "Check out music and videos from DJ PARTYBOXX.",
-    watchVideo: "▶ WATCH VIDEO",
-    allVideos: "VIEW ALL VIDEOS",
-    watchListen: "WATCH & LISTEN",
-    youtubeIntro: "Visit my official YouTube channel. Discover mixes, remixes and new music projects!",
-    subscribe: "▶ SUBSCRIBE ON YOUTUBE",
-    stayConnected: "STAY CONNECTED",
-    theBeat: "THE BEAT",
-    contactText: "Stay tuned for new music, remixes and projects. Follow DJ PARTYBOXX on YouTube!",
-    visitChannel: "VISIT MY CHANNEL",
-    rights: "All rights reserved.",
-    official: "OFFICIAL WEBSITE"
-  },
+      document.documentElement.lang = lang;
 
-  pl: {
-    navAbout: "O MNIE",
-    navMusic: "MUZYKA",
-    navReleases: "UTWORY",
-    heroTag: "OFICJALNA STRONA MUZYCZNA",
-    heroSlogan: "POCZUJ MUZYKĘ. ŻYJ RYTMEM.",
-    discover: "ODKRYJ MOJĄ MUZYKĘ",
-    aboutLabel: "WITAJ W MOIM ŚWIECIE",
-    me: "MNIE",
-    aboutText: "Witaj na oficjalnej stronie DJ PARTYBOXX! Odkrywaj muzykę elektroniczną, remiksy i nowe projekty. Od klimatycznego Deep House po mocne dropy Bass House. Podkręć głośność i ciesz się muzyką!",
-    musicLabel: "MOJE BRZMIENIE",
-    style: "MUZYCZNE",
-    musicIntro: "Różne brzmienia. Jedna pasja. Muzyka elektroniczna.",
-    deepText: "Klimatyczne dźwięki, melodyjne brzmienia i głęboka energia.",
-    bassText: "Mocne linie basowe, energetyczne dropy i potężne bity.",
-    remixes: "Remiksy",
-    remixText: "Elektroniczne remiksy i projekty muzyczne.",
-    newMusic: "NOWA MUZYKA",
-    releases: "UTWORY",
-    releaseIntro: "Odkryj muzykę i filmy DJ PARTYBOXX.",
-    watchVideo: "▶ OBEJRZYJ FILM",
-    allVideos: "ZOBACZ WSZYSTKIE FILMY",
-    watchListen: "OGLĄDAJ I SŁUCHAJ",
-    youtubeIntro: "Odwiedź mój oficjalny kanał YouTube. Odkrywaj miksy, remiksy i nowe projekty muzyczne!",
-    subscribe: "▶ SUBSKRYBUJ NA YOUTUBE",
-    stayConnected: "BĄDŹ NA BIEŻĄCO",
-    theBeat: "RYTM",
-    contactText: "Śledź nowe utwory, remiksy i projekty. Obserwuj DJ PARTYBOXX na YouTube!",
-    visitChannel: "ODWIEDŹ MÓJ KANAŁ",
-    rights: "Wszelkie prawa zastrzeżone.",
-    official: "OFICJALNA STRONA"
-  }
-};
+      document.querySelectorAll("[data-i18n]").forEach(element => {
+        const key = element.dataset.i18n;
+        if (dictionary[key]) {
+          element.textContent = dictionary[key];
+        }
+      });
 
-function setLanguage(lang) {
-  if (!translations[lang]) return;
+      document.getElementById("plBtn").classList.toggle("active", lang === "pl");
+      document.getElementById("enBtn").classList.toggle("active", lang === "en");
 
-  document.documentElement.lang = lang;
-
-  document.querySelectorAll("[data-i18n]").forEach(element => {
-    const key = element.dataset.i18n;
-    if (translations[lang][key]) {
-      element.textContent = translations[lang][key];
+      try {
+        localStorage.setItem("djpartyboxx-language", lang);
+      } catch (error) {
+        // Language selection still works without local storage.
+      }
     }
-  });
 
-  document.getElementById("plButton").classList.toggle("active", lang === "pl");
-  document.getElementById("enButton").classList.toggle("active", lang === "en");
+    function detectLanguage() {
+      try {
+        const saved = localStorage.getItem("djpartyboxx-language");
+        if (saved && translations[saved]) return saved;
+      } catch (error) {
+        // Continue with device language.
+      }
 
-  document.title = lang === "pl"
-    ? "DJ PARTYBOXX | Oficjalna strona"
-    : "DJ PARTYBOXX | Official Website";
-}
+      const deviceLanguage =
+        navigator.languages?.[0] || navigator.language || "en";
 
-// Automatic language detection
-const deviceLanguage = (
-  navigator.languages && navigator.languages.length
-    ? navigator.languages[0]
-    : navigator.language || "en"
-).toLowerCase();
+      return deviceLanguage.toLowerCase().startsWith("pl") ? "pl" : "en";
+    }
 
-const selectedLanguage = deviceLanguage.startsWith("pl") ? "pl" : "en";
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-setLanguage(selectedLanguage);
-</script>
-
+    setLanguage(detectLanguage());
+  </script>
 </body>
 </html>
