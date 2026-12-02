@@ -1,11 +1,14 @@
+
 <!DOCTYPE html>
 <html lang="pl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080510">
-<meta name="description" content="DJPARTYBOXX – Electronic Music Experience">
-<title>DJPARTYBOXX | Purple Cyber</title>
+<meta name="description" content="DJPARTYBOXX – muzyka elektroniczna, Deep House, Bass House i remiksy.">
+<title>DJPARTYBOXX</title>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23080510'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23c084fc'%3ED%3C/text%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,9 +17,7 @@
 <style>
 :root {
   --bg:#080510;
-  --panel:#120b20;
   --purple:#a855f7;
-  --violet:#7c3aed;
   --pink:#ec4899;
   --white:#fff;
   --muted:#a69ab8;
@@ -35,7 +36,7 @@ html {
 
 body {
   background:var(--bg);
-  color:var(--white);
+  color:white;
   font-family:Inter,sans-serif;
   overflow-x:hidden;
 }
@@ -78,16 +79,12 @@ a {
   color:inherit;
 }
 
-button {
-  font-family:inherit;
-}
-
 header {
   position:fixed;
   top:0;
   width:100%;
   z-index:100;
-  background:#080510c9;
+  background:#080510dc;
   backdrop-filter:blur(20px);
   border-bottom:1px solid #a855f725;
 }
@@ -588,7 +585,7 @@ footer strong {
     <a href="#about" data-t="nav1">O MNIE</a>
     <a href="#styles" data-t="nav2">STYLE</a>
     <a href="#music" data-t="nav3">MUZYKA</a>
-    <a href="#contact" data-t="nav4">KONTAKT</a>
+    <a href="#contact" data-t="nav4">KANAŁ</a>
   </div>
 
   <div class="lang">
@@ -605,28 +602,28 @@ footer strong {
 
   <div class="status">
     <span class="dot"></span>
-    ELECTRONIC MUSIC EXPERIENCE
+    <span data-t="status">MUZYKA ELEKTRONICZNA</span>
   </div>
 
   <h1>
-    WELCOME TO
+    <span data-t="welcome">WITAJ W</span>
     <span>DJPARTYBOXX</span>
   </h1>
 
   <p class="hero-sub" data-t="hero">
-    Enter the world of electronic music. Deep melodies, powerful bass
-    and unforgettable drops. Feel the energy.
+    Wejdź do świata muzyki elektronicznej. Głębokie melodie, mocny bas i niezapomniane dropy. Poczuj energię.
   </p>
 
   <div class="hero-buttons">
     <a class="btn btn-primary"
        href="https://www.youtube.com/@DJPARTYBOXX"
-       target="_blank" rel="noopener">
-       ▶ YOUTUBE CHANNEL
+       target="_blank" rel="noopener"
+       data-t="youtube">
+       ▶ KANAŁ YOUTUBE
     </a>
 
     <a class="btn btn-outline" href="#music" data-t="discover">
-       EXPLORE MUSIC
+       ODKRYJ MUZYKĘ
     </a>
   </div>
 
@@ -636,28 +633,28 @@ footer strong {
 </div>
 
 <section id="about" class="reveal">
-  <div class="section-label">01 / ABOUT</div>
+  <div class="section-label" data-t="label1">01 / O PROJEKCIE</div>
+
   <h2 class="section-title" data-t="aboutTitle">
-    THE WORLD OF <span>DJPARTYBOXX</span>
+    ŚWIAT <span>DJPARTYBOXX</span>
   </h2>
 
   <div class="about-box">
     <p data-t="aboutText">
-      DJPARTYBOXX is an electronic music project built around
-      Deep House, Bass House and original remixes.
-      Discover a unique sound, powerful bass and electronic energy.
+      DJPARTYBOXX to projekt muzyki elektronicznej oparty na Deep House, Bass House i autorskich remiksach. Poznaj wyjątkowe brzmienie, mocny bas i elektroniczną energię.
     </p>
   </div>
 </section>
 
 <section id="styles" class="reveal">
-  <div class="section-label">02 / SOUND</div>
+  <div class="section-label" data-t="label2">02 / BRZMIENIE</div>
+
   <h2 class="section-title" data-t="stylesTitle">
-    OUR <span>SOUND</span>
+    NASZE <span>BRZMIENIE</span>
   </h2>
 
   <p class="section-desc" data-t="stylesDesc">
-    Three dimensions of electronic music.
+    Trzy wymiary muzyki elektronicznej.
   </p>
 
   <div class="cards">
@@ -667,7 +664,7 @@ footer strong {
       <div class="card-icon">🌌</div>
       <h3>DEEP HOUSE</h3>
       <p data-t="deep">
-        Atmospheric melodies, deep basslines and smooth electronic vibes.
+        Klimatyczne melodie, głębokie linie basowe i płynne elektroniczne brzmienia.
       </p>
     </div>
 
@@ -676,16 +673,16 @@ footer strong {
       <div class="card-icon">⚡</div>
       <h3>BASS HOUSE</h3>
       <p data-t="bass">
-        Heavy bass, energetic drops and powerful club sounds.
+        Mocny bas, energetyczne dropy i potężne klubowe brzmienie.
       </p>
     </div>
 
     <div class="card">
       <span class="card-number">03</span>
       <div class="card-icon">🎧</div>
-      <h3>REMIXES</h3>
+      <h3 data-t="remixTitle">REMIXY</h3>
       <p data-t="remix">
-        Creative electronic remixes and fresh musical ideas.
+        Kreatywne elektroniczne remiksy i świeże pomysły muzyczne.
       </p>
     </div>
 
@@ -693,13 +690,14 @@ footer strong {
 </section>
 
 <section id="music" class="reveal">
-  <div class="section-label">03 / PLAYER</div>
+  <div class="section-label" data-t="label3">03 / ODTWARZACZ</div>
+
   <h2 class="section-title" data-t="musicTitle">
-    LATEST <span>TRACK</span>
+    NAJNOWSZY <span>UTWÓR</span>
   </h2>
 
   <p class="section-desc" data-t="musicDesc">
-    Experience DJPARTYBOXX on YouTube.
+    Odkryj DJPARTYBOXX na YouTube.
   </p>
 
   <div class="music-panel">
@@ -715,33 +713,39 @@ footer strong {
     <div class="music-info">
       <div>
         <h3>DJPARTYBOXX</h3>
-        <p data-t="musicCaption">Electronic Music / Official Channel</p>
+        <p data-t="musicCaption">Muzyka elektroniczna / Oficjalny kanał</p>
       </div>
-      <div class="music-tag">PURPLE CYBER</div>
+      <div class="music-tag" data-t="musicTag">OFICJALNY KANAŁ</div>
     </div>
   </div>
 
   <div class="hero-buttons">
     <a class="btn btn-outline"
        href="https://www.youtube.com/@DJPARTYBOXX/videos"
-       target="_blank" rel="noopener" data-t="more">
-       MORE TRACKS →
+       target="_blank" rel="noopener"
+       data-t="more">
+       WIĘCEJ UTWORÓW →
     </a>
   </div>
 </section>
 
 <section id="contact" class="reveal">
   <div class="cyber-banner">
-    <div class="section-label">04 / JOIN THE EXPERIENCE</div>
-    <h2 data-t="joinTitle">FEEL THE <span>ENERGY</span></h2>
+    <div class="section-label" data-t="label4">04 / DOŁĄCZ DO NAS</div>
+
+    <h2 data-t="joinTitle">
+      POCZUJ <span>ENERGIĘ</span>
+    </h2>
+
     <p data-t="joinText">
-      Discover new sounds. Follow the journey. Join DJPARTYBOXX.
+      Odkrywaj nowe brzmienia. Śledź rozwój projektu. Dołącz do DJPARTYBOXX.
     </p>
 
     <a class="btn btn-primary"
        href="https://www.youtube.com/@DJPARTYBOXX?sub_confirmation=1"
-       target="_blank" rel="noopener" data-t="subscribe">
-       ▶ SUBSCRIBE
+       target="_blank" rel="noopener"
+       data-t="subscribe">
+       ▶ SUBSKRYBUJ
     </a>
   </div>
 </section>
@@ -751,7 +755,7 @@ footer strong {
 <footer>
   © <span id="year"></span> <strong>DJPARTYBOXX</strong>
   <br>
-  <span data-t="footer">ALL RIGHTS RESERVED / PURPLE CYBER EXPERIENCE</span>
+  <span data-t="footer">WSZELKIE PRAWA ZASTRZEŻONE</span>
 </footer>
 
 <script>
@@ -760,56 +764,98 @@ const translations = {
     nav1:"O MNIE",
     nav2:"STYLE",
     nav3:"MUZYKA",
-    nav4:"KONTAKT",
+    nav4:"KANAŁ",
+
+    status:"MUZYKA ELEKTRONICZNA",
+    welcome:"WITAJ W",
+
     hero:"Wejdź do świata muzyki elektronicznej. Głębokie melodie, mocny bas i niezapomniane dropy. Poczuj energię.",
+
+    youtube:"▶ KANAŁ YOUTUBE",
     discover:"ODKRYJ MUZYKĘ",
+
+    label1:"01 / O PROJEKCIE",
     aboutTitle:'ŚWIAT <span>DJPARTYBOXX</span>',
     aboutText:"DJPARTYBOXX to projekt muzyki elektronicznej oparty na Deep House, Bass House i autorskich remiksach. Poznaj wyjątkowe brzmienie, mocny bas i elektroniczną energię.",
+
+    label2:"02 / BRZMIENIE",
     stylesTitle:'NASZE <span>BRZMIENIE</span>',
     stylesDesc:"Trzy wymiary muzyki elektronicznej.",
+
     deep:"Klimatyczne melodie, głębokie linie basowe i płynne elektroniczne brzmienia.",
     bass:"Mocny bas, energetyczne dropy i potężne klubowe brzmienie.",
+    remixTitle:"REMIXY",
     remix:"Kreatywne elektroniczne remiksy i świeże pomysły muzyczne.",
+
+    label3:"03 / ODTWARZACZ",
     musicTitle:'NAJNOWSZY <span>UTWÓR</span>',
     musicDesc:"Odkryj DJPARTYBOXX na YouTube.",
     musicCaption:"Muzyka elektroniczna / Oficjalny kanał",
+    musicTag:"OFICJALNY KANAŁ",
     more:"WIĘCEJ UTWORÓW →",
+
+    label4:"04 / DOŁĄCZ DO NAS",
     joinTitle:'POCZUJ <span>ENERGIĘ</span>',
     joinText:"Odkrywaj nowe brzmienia. Śledź rozwój projektu. Dołącz do DJPARTYBOXX.",
     subscribe:"▶ SUBSKRYBUJ",
-    footer:"WSZELKIE PRAWA ZASTRZEŻONE / PURPLE CYBER EXPERIENCE"
+
+    footer:"WSZELKIE PRAWA ZASTRZEŻONE"
   },
+
   en: {
     nav1:"ABOUT",
     nav2:"STYLES",
     nav3:"MUSIC",
-    nav4:"CONTACT",
+    nav4:"CHANNEL",
+
+    status:"ELECTRONIC MUSIC",
+    welcome:"WELCOME TO",
+
     hero:"Enter the world of electronic music. Deep melodies, powerful bass and unforgettable drops. Feel the energy.",
+
+    youtube:"▶ YOUTUBE CHANNEL",
     discover:"EXPLORE MUSIC",
+
+    label1:"01 / ABOUT",
     aboutTitle:'THE WORLD OF <span>DJPARTYBOXX</span>',
     aboutText:"DJPARTYBOXX is an electronic music project built around Deep House, Bass House and original remixes. Discover a unique sound, powerful bass and electronic energy.",
+
+    label2:"02 / SOUND",
     stylesTitle:'OUR <span>SOUND</span>',
     stylesDesc:"Three dimensions of electronic music.",
+
     deep:"Atmospheric melodies, deep basslines and smooth electronic vibes.",
     bass:"Heavy bass, energetic drops and powerful club sounds.",
+    remixTitle:"REMIXES",
     remix:"Creative electronic remixes and fresh musical ideas.",
+
+    label3:"03 / PLAYER",
     musicTitle:'LATEST <span>TRACK</span>',
-    musicDesc:"Experience DJPARTYBOXX on YouTube.",
+    musicDesc:"Discover DJPARTYBOXX on YouTube.",
     musicCaption:"Electronic Music / Official Channel",
+    musicTag:"OFFICIAL CHANNEL",
     more:"MORE TRACKS →",
+
+    label4:"04 / JOIN US",
     joinTitle:'FEEL THE <span>ENERGY</span>',
     joinText:"Discover new sounds. Follow the journey. Join DJPARTYBOXX.",
     subscribe:"▶ SUBSCRIBE",
-    footer:"ALL RIGHTS RESERVED / PURPLE CYBER EXPERIENCE"
+
+    footer:"ALL RIGHTS RESERVED"
   }
 };
 
 function setLanguage(lang) {
+  if(!translations[lang]) return;
+
   document.documentElement.lang=lang;
 
   document.querySelectorAll("[data-t]").forEach(el=>{
     const value=translations[lang][el.dataset.t];
-    if(value) el.innerHTML=value;
+
+    if(value !== undefined) {
+      el.innerHTML=value;
+    }
   });
 
   document.getElementById("plBtn").classList.toggle("active",lang==="pl");
@@ -820,24 +866,23 @@ function setLanguage(lang) {
   } catch(e) {}
 }
 
-let language="en";
+function detectLanguage() {
+  try {
+    const saved=localStorage.getItem("djpartyboxx-lang");
 
-try {
-  const saved=localStorage.getItem("djpartyboxx-lang");
-  if(saved==="pl" || saved==="en") {
-    language=saved;
-  } else {
-    language=(navigator.language || "en").toLowerCase().startsWith("pl")?"pl":"en";
-  }
-} catch(e) {
-  language=(navigator.language || "en").toLowerCase().startsWith("pl")?"pl":"en";
+    if(saved==="pl" || saved==="en") return saved;
+  } catch(e) {}
+
+  const deviceLanguage=navigator.languages?.[0] || navigator.language || "pl";
+
+  return deviceLanguage.toLowerCase().startsWith("pl")?"pl":"en";
 }
 
-setLanguage(language);
+setLanguage(detectLanguage());
 
 document.getElementById("year").textContent=new Date().getFullYear();
 
-// Animated equalizer
+// EQUALIZER
 const visualizer=document.getElementById("visualizer");
 
 for(let i=0;i<55;i++){
@@ -849,30 +894,36 @@ for(let i=0;i<55;i++){
   visualizer.appendChild(bar);
 }
 
-// Background particles
+// PARTICLES
 const canvas=document.getElementById("particles");
 const ctx=canvas.getContext("2d");
+
 let particles=[];
 let width=0;
 let height=0;
 
 function resize(){
   const ratio=Math.min(window.devicePixelRatio || 1,2);
+
   width=window.innerWidth;
   height=window.innerHeight;
+
   canvas.width=width*ratio;
   canvas.height=height*ratio;
+
   canvas.style.width=width+"px";
   canvas.style.height=height+"px";
+
   ctx.setTransform(ratio,0,0,ratio,0,0);
 
   const count=Math.min(85,Math.floor(width/15));
+
   particles=Array.from({length:count},()=>({
     x:Math.random()*width,
     y:Math.random()*height,
     vx:(Math.random()-.5)*.45,
     vy:(Math.random()-.5)*.45,
-    r:Math.random()*2+0.5
+    r:Math.random()*2+.5
   }));
 }
 
@@ -888,6 +939,7 @@ function animate(){
 
     ctx.beginPath();
     ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+
     ctx.fillStyle="#c084fc";
     ctx.shadowBlur=12;
     ctx.shadowColor="#a855f7";
@@ -899,13 +951,16 @@ function animate(){
   for(let i=0;i<particles.length;i++){
     for(let j=i+1;j<particles.length;j++){
       const a=particles[i],b=particles[j];
-      const dx=a.x-b.x,dy=a.y-b.y;
+
+      const dx=a.x-b.x;
+      const dy=a.y-b.y;
       const distance=Math.sqrt(dx*dx+dy*dy);
 
       if(distance<115){
         ctx.beginPath();
         ctx.moveTo(a.x,a.y);
         ctx.lineTo(b.x,b.y);
+
         ctx.strokeStyle=`rgba(168,85,247,${(1-distance/115)*.2})`;
         ctx.lineWidth=.7;
         ctx.stroke();
@@ -921,7 +976,7 @@ animate();
 
 window.addEventListener("resize",resize);
 
-// Scroll reveal
+// SCROLL ANIMATIONS
 const observer=new IntersectionObserver(entries=>{
   entries.forEach(entry=>{
     if(entry.isIntersecting){
@@ -931,7 +986,9 @@ const observer=new IntersectionObserver(entries=>{
   });
 },{threshold:.12});
 
-document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+document.querySelectorAll(".reveal").forEach(el=>{
+  observer.observe(el);
+});
 </script>
 
 </body>
